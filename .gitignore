@@ -1,0 +1,6 @@
+﻿.venv/
+__pycache__/
+.ipynb_checkpoints/
+patch_task6.py
+patch_charts.py
+add_findings.py

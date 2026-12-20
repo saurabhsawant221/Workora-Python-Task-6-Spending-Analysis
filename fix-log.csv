@@ -1,0 +1,7 @@
+step,rows,fix
+spaces,2,"Removed spaces around values, such as ""Food """
+dates,67,Standardized date formats
+amounts,19,Removed Rs and thousands commas
+categories,41,Standardized category names
+missing amounts,16,Removed rows without amounts
+duplicates,4,Removed exact duplicate expenses
